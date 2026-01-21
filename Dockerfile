@@ -47,3 +47,7 @@ HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
 
 # Start the application
 CMD ["node", "dist/main"]
+
+# docker build -t hoidanit-backend-nestjs .
+
+# docker run -d -p 3000:3000 --name hoidanit-nest-app hoidanit-backend-nestjs
